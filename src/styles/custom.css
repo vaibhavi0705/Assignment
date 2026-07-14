@@ -1,0 +1,226 @@
+
+:root {
+  --primary-brand: #25546B;
+  --accent-rust: #954832;
+  --accent-coral: #F79E84;
+  --bg-figma: #FFF6EA; 
+  --font-serif: 'EB Garamond', serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-action: 'Nunito Sans', sans-serif;
+  --gold-pkg: #C5A880;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 116px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-figma);
+  color: #333333;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.figma-container {
+  padding-left: 120px !important;
+  padding-right: 120px !important;
+}
+
+@media (max-width: 1199.98px) {
+  .figma-container {
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .figma-container {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}
+
+/* home page */
+.landing-hero-shell {
+  background: 
+    linear-gradient(180deg, rgb(198, 106, 76) 0%, rgba(255, 246, 234, 0) 15%), 
+    linear-gradient(180deg, rgba(255, 246, 234, 0.05) 0%, rgba(255, 246, 234, 0.15) 60%, #FFF6EA 100%),
+    linear-gradient(90deg, rgba(255, 246, 234, 0.93) 30%, rgba(255, 246, 234, 0.65) 65%, rgba(255, 246, 234, 0.1) 100%),
+    url('../assets/Home/background.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+@media (max-width: 991.98px) {
+  .landing-hero-shell {
+    background: 
+      linear-gradient(180deg, #FFF6EA 45%, rgba(255, 246, 234, 0.8) 75%, rgba(255, 246, 234, 0.3) 100%),
+      url('../assets/Home/background.jpg') no-repeat center center;
+  }
+}
+
+.figma-navbar {
+  height: 116px;
+  background: transparent !important;
+  border-bottom: none !important;
+}
+
+
+.figma-navbar .nav-link {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  color: #ffffff !important;
+}
+.figma-navbar .nav-link:hover {
+  color: var(--accent-rust) !important;
+}
+
+.figma-navbar .nav-link.active {
+  color: var(--accent-rust) !important;
+}
+
+.blended-portrait {
+  max-height: 500px;
+  object-fit: contain;
+  mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 50px;
+  line-height: 1.2;
+  color: #1A1A1A;
+  max-width: 545px;
+}
+
+.hero-title .discover-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--accent-rust);
+}
+
+.btn-figma-primary {
+  background-color: var(--primary-brand) !important;
+  color: #ffffff !important;
+  font-family: var(--font-action);
+  font-weight: 600;
+  font-size: 16px;
+  width: 128px;
+  height: 46px;
+  border-radius: 8px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.watch-link {
+  font-family: var(--font-action);
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--primary-brand) !important;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  height: 46px;
+}
+
+
+.figma-section-tag {
+  font-family: var(--font-serif) !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  text-transform: none !important;
+}
+
+.figma-main-headline {
+  font-family: var(--font-serif) !important;
+  font-weight: 500 !important;
+  font-size: 36px !important;
+  line-height: 1.3 !important;
+  color: #1A1A1A;
+}
+/* devine service */
+.services-wrapper {
+  background: 
+    linear-gradient(180deg, #FFF6EA 0%, rgba(255, 246, 234, 0.6) 12%, rgba(255, 246, 234, 0.5) 88%, #FFF6EA 100%),
+    url('../assets/DevineService/Background.png') no-repeat center center;
+  background-size: cover;
+}
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+.cards-image{
+    width: 120%;
+    
+}
+.service-tab {
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+  border: none !important;
+  color: #25546B;
+  background: transparent !important;
+}
+
+.service-tab.active {
+  background-color: #243E56 !important;
+  color: #ffffff !important;
+}
+
+.service-desc-box {
+  background-color: var(--accent-coral);
+  color: #1A2836;
+  font-size: 0.925rem;
+  line-height: 1.6;
+}
+
+/* cosmic guidence */
+.guidance-outer-wrap {
+  background: 
+    linear-gradient(180deg, #FFF6EA 0%, rgba(255, 246, 234, 0.05) 15%, rgba(255, 246, 234, 0.05) 85%, #FFF6EA 100%),
+    url('../assets/CosmicGuidance/Background.png') no-repeat center center;
+  background-size: cover;
+}
+
+.cosmic-card {
+  background: url('../assets/CosmicGuidance/Vector.png') no-repeat center center;
+  background-size: 100% 100%;
+  color: #ffffff;
+  min-height: 520px;
+  border-radius: 4px;
+}
+
+.cosmic-card-inner {
+  padding: 16px 14px 10px 14px; 
+}
+
+.hide-scrollbar {
+  scrollbar-width: none; 
+  -ms-overflow-style: none; 
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; 
+}
+
+.text-gold {
+  color: var(--gold-pkg) !important;
+}
+
+.border-gold {
+  border-color: rgba(197, 168, 128, 0.2) !important;
+}
+
+.about-wrapper {
+  background: 
+    linear-gradient(180deg, #FFF6EA 0%, rgba(255, 246, 234, 0.8) 10%, rgba(255, 246, 234, 0.8) 90%, #FFF6EA 100%),
+    url('../assets/AboutCards/Background.png') no-repeat center center;
+  background-size: cover;
+}
